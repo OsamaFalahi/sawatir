@@ -16,16 +16,21 @@
       <div class="footer-col">
         <h4>روابط سريعة</h4>
 <ul>
-           <li><a href="#home">الرئيسية</a></li>
-           <li><a href="#about">من نحن</a></li>
-           <li><a href="#services">خدماتنا</a></li>
-           <li><a href="#gallery">أعمالنا</a></li>
-           <li><a href="#hangar">هناجر ومستودعات</a></li>
-           <li><a href="#brgolat">برجولات</a></li>
-           <li><a href="#baytshar">بيوت شعر</a></li>
-           <li><a href="#testimonials">آراء العملاء</a></li>
-           <li><a href="#why">لماذا نحن</a></li>
-         </ul>
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#why">لماذا نحن؟</a></li>
+            <li><a href="#services">الخدمات</a></li>
+            <li><a href="#gallery">معرض الأعمال</a></li>
+            <li><a href="#hangar">هناجر ومستودعات</a></li>
+            <li><a href="#brgolat">برجولات</a></li>
+            <li><a href="#baytshar">بيوت شعر</a></li>
+            <li><a href="#why-naif">لماذا يختار العملاء نايف؟</a></li>
+            <li><a href="#steps">خطوات العمل</a></li>
+            <li><a href="#materials">الخامات المستخدمة</a></li>
+            <li><a href="#clients">من هم عملاؤنا</a></li>
+            <li><a href="#areas">مناطق الخدمة</a></li>
+            <li><a href="#faq">الاسئلة الشائعة</a></li>
+            <li><a href="#contact">الاستشارة المجانية</a></li>
+          </ul>
       </div>
       <div class="footer-col">
         <h4>خدماتنا</h4>

@@ -27,19 +27,23 @@
         <span class="logo-text">نايف</span>
       </a>
 <nav class="nav" id="nav">
-         <ul class="nav-list">
-<li><a href="#home" class="nav-link active">الرئيسية</a></li>
-            <li><a href="#about" class="nav-link">من نحن</a></li>
-            <li><a href="#services" class="nav-link">خدماتنا</a></li>
-            <li><a href="#gallery" class="nav-link">أعمالنا</a></li>
-            <li><a href="#why" class="nav-link">لماذا نحن</a></li>
-            <li><a href="#hangar" class="nav-link">هناجر</a></li>
-            <li><a href="#brgolat" class="nav-link">برجولات</a></li>
-            <li><a href="#baytshar" class="nav-link">بيوت شعر</a></li>
-            <li><a href="#testimonials" class="nav-link">آراء العملاء</a></li>
-            <li><a href="#contact" class="nav-link">تواصل معنا</a></li>
-         </ul>
-       </nav>
+          <ul class="nav-list">
+ <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+             <li><a href="#why" class="nav-link">لماذا نحن؟</a></li>
+             <li><a href="#services" class="nav-link">الخدمات</a></li>
+             <li><a href="#gallery" class="nav-link">معرض الأعمال</a></li>
+             <li><a href="#hangar" class="nav-link">هناجر</a></li>
+             <li><a href="#brgolat" class="nav-link">برجولات</a></li>
+             <li><a href="#baytshar" class="nav-link">بيوت شعر</a></li>
+             <li><a href="#why-naif" class="nav-link">لماذا يختار العملاء نايف؟</a></li>
+             <li><a href="#steps" class="nav-link">خطوات العمل</a></li>
+             <li><a href="#materials" class="nav-link">الخامات المستخدمة</a></li>
+             <li><a href="#clients" class="nav-link">من هم عملاؤنا</a></li>
+             <li><a href="#areas" class="nav-link">مناطق الخدمة</a></li>
+             <li><a href="#faq" class="nav-link">الاسئلة الشائعة</a></li>
+             <li><a href="#contact" class="nav-link">الاستشارة المجانية</a></li>
+          </ul>
+        </nav>
 <div class="header-actions">
          <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
            <span></span><span></span><span></span>

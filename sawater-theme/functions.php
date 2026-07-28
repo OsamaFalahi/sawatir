@@ -32,17 +32,16 @@ add_action('after_setup_theme', 'sawater_theme_setup');
  * Enqueue Scripts and Styles
  */
 function sawater_enqueue_scripts() {
-    // Enqueue main CSS
-    wp_enqueue_style('sawater-style', get_template_directory_uri() . '/css/style.css', array(), '1.0.0');
+    $css_path = get_template_directory() . '/css/style.css';
+    $js_path = get_template_directory() . '/js/main.js';
+
+    wp_enqueue_style('sawater-style', get_template_directory_uri() . '/css/style.css', array(), filemtime($css_path));
     
-    // Enqueue Google Fonts
     wp_enqueue_style('sawater-google-fonts', 'https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap', array(), null);
     
-    // Enqueue Font Awesome
     wp_enqueue_style('sawater-font-awesome', 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css', array(), '6.5.1');
     
-    // Enqueue main JS
-    wp_enqueue_script('sawater-main-js', get_template_directory_uri() . '/js/main.js', array(), '1.0.0', true);
+    wp_enqueue_script('sawater-main-js', get_template_directory_uri() . '/js/main.js', array(), filemtime($js_path), true);
 }
 add_action('wp_enqueue_scripts', 'sawater_enqueue_scripts');
 

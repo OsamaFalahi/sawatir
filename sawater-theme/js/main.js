@@ -1,4 +1,6 @@
 document.addEventListener('DOMContentLoaded', function() {
+  try {
+    document.documentElement.classList.add('js');
 
   // Header scroll effect
   const header = document.getElementById('header');
@@ -114,7 +116,7 @@ document.addEventListener('DOMContentLoaded', function() {
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.querySelector('.lightbox-img');
   const lightboxClose = document.querySelector('.lightbox-close');
-  const galleryItems = document.querySelectorAll('.gallery-item, .hangar-item, .brgolat-item');
+  const galleryItems = document.querySelectorAll('.gallery-item, .hangar-item, .brgolat-item, .material-card');
 
   galleryItems.forEach(function(item) {
     item.addEventListener('click', function() {
@@ -190,4 +192,28 @@ document.addEventListener('DOMContentLoaded', function() {
     }
   });
 
+  // Testimonials carousel
+  const testimonialPrev = document.querySelector('.testimonial-prev');
+  const testimonialNext = document.querySelector('.testimonial-next');
+  const testimonialsTrack = document.querySelector('.testimonials-track');
+
+  if (testimonialsTrack && testimonialPrev && testimonialNext) {
+    const card = testimonialsTrack.querySelector('.testimonial-card');
+    const gap = 24;
+    const scrollAmount = card ? card.offsetWidth + gap : 340;
+
+    testimonialPrev.addEventListener('click', function() {
+      testimonialsTrack.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+    });
+
+    testimonialNext.addEventListener('click', function() {
+      testimonialsTrack.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+    });
+  }
+  } catch (e) {
+    console.error('JS Error:', e);
+  }
+
 });
+
+// });

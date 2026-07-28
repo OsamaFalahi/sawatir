@@ -12,32 +12,32 @@
         <span class="hero-tag">مضلات وسواتر نايف - الرياض</span>
         <h1 class="hero-title">تنفيذ مظلات وسواتر في جميع أنحاء المملكة</h1>
         <p class="hero-desc">تركيب خلال 48 ساعة</p>
-        <div class="hero-features">
-          <div class="hero-feature-item">
-            <span class="check-icon">✅</span>
-            <span>ضمان حتى 10 سنوات</span>
+        <div class="hero-features-horizontal">
+          <div class="hero-feature-h">
+            <i class="fas fa-pen-ruler"></i>
+            <span>تصميمات عصرية</span>
           </div>
-          <div class="hero-feature-item">
-            <span class="check-icon">✅</span>
-            <span>زيارة ومعاينة مجانية</span>
+          <div class="hero-feature-h">
+            <i class="fas fa-gem"></i>
+            <span>خامات عالية الجودة</span>
           </div>
-          <div class="hero-feature-item">
-            <span class="check-icon">✅</span>
-            <span>أسعار مباشرة من المصنع</span>
+          <div class="hero-feature-h">
+            <i class="fas fa-calendar-check"></i>
+            <span>معاينة مجانية</span>
           </div>
-          <div class="hero-feature-item">
-            <span class="star-icon">⭐️⭐️⭐️⭐️⭐️</span>
-            <span>أكثر من 1000 مشروع تم تنفيذه</span>
+          <div class="hero-feature-h">
+            <i class="fas fa-bolt"></i>
+            <span>تنفيذ سريع بأسعار تنافسية</span>
           </div>
         </div>
 <div class="hero-actions">
            <a href="https://wa.me/966583772790" class="hero-cta" target="_blank" rel="noopener">
-             <span class="btn-icon">🟢</span> اطلب عرض سعر
+             <i class="fab fa-whatsapp"></i> اطلب عرض سعر
            </a>
            <a href="tel:+966583772790" class="btn btn-outline">
-             <span class="btn-icon">📞</span> اتصل الآن
+             <i class="fas fa-phone"></i> اتصل الآن
            </a>
-         </div>
+          </div>
         </div>
       </div>
     </div>
@@ -48,31 +48,119 @@
   <div class="container">
     <div class="stats-bar-grid">
       <div class="stat-bar-item">
-        <div class="stars">★★★★★</div>
-        <span>4.9</span>
+        <div class="stat-icon">
+          <i class="fas fa-star"></i>
+        </div>
+        <div class="stars-gold">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <div class="stat-main">
+          <span class="stat-number">4.9</span>
+          <span class="stat-label">تقييم العملاء</span>
+        </div>
       </div>
       <div class="stat-bar-item">
-        <span>+1000</span>
-        <span>مشروع</span>
+        <div class="stat-icon">
+          <i class="fas fa-hard-hat"></i>
+        </div>
+        <div class="stat-main">
+          <span class="stat-number">+1000</span>
+          <span class="stat-label">مشروع تم تنفيذه</span>
+        </div>
       </div>
       <div class="stat-bar-item">
-        <span>15</span>
-        <span>سنة خبرة</span>
+        <div class="stat-icon">
+          <i class="fas fa-award"></i>
+        </div>
+        <div class="stat-main">
+          <span class="stat-number">15</span>
+          <span class="stat-label">سنة خبرة</span>
+        </div>
       </div>
       <div class="stat-bar-item">
-        <span>ضمان</span>
-        <span>حتى 10 سنوات</span>
+        <div class="stat-icon">
+          <i class="fas fa-shield-halved"></i>
+        </div>
+        <div class="stat-main">
+          <span class="stat-number">10</span>
+          <span class="stat-label">سنوات ضمان</span>
+        </div>
       </div>
       <div class="stat-bar-item">
-        <span>خدمة</span>
-        <span>جميع أحياء الرياض</span>
+        <div class="stat-icon">
+          <i class="fas fa-map-location-dot"></i>
+        </div>
+        <div class="stat-main">
+          <span class="stat-number">الرياض</span>
+          <span class="stat-label">جميع الأحياء</span>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
+<!-- Why Choose Us Section -->
+<section id="why" class="why section">
+  <div class="container">
+    <div class="section-header" data-animate="fade-up">
+      <span class="section-tag">لماذا نحن</span>
+      <h2 class="section-title">ليش تختارنا؟</h2>
+      <p class="section-desc">نقدم جودة عالية واحترافية في كل مشروع</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card" data-animate="fade-up" data-delay="100">
+        <div class="why-icon">
+          <i class="fas fa-gem"></i>
+        </div>
+        <h3>خامات قوية</h3>
+        <p>نستخدم أجود الخامات تتحمل الحرارة والشمس</p>
+      </div>
+      <div class="why-card" data-animate="fade-up" data-delay="200">
+        <div class="why-icon">
+          <i class="fas fa-tools"></i>
+        </div>
+        <h3>فريق محترف</h3>
+        <p>فريق مهندسين وفنيين خبرة في المضلات والسواتر</p>
+      </div>
+      <div class="why-card" data-animate="fade-up" data-delay="300">
+        <div class="why-icon">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <h3>ضمان</h3>
+        <p>ضمان يصل لـ 10 سنوات على كل العمل مع صيانة مجانية</p>
+      </div>
+      <div class="why-card" data-animate="fade-up" data-delay="400">
+        <div class="why-icon">
+          <i class="fas fa-clock"></i>
+        </div>
+        <h3>نلتزم بالمواعيد</h3>
+        <p>نلتزم بمواعيد التسليم مع الحفاظ على الجودة</p>
+      </div>
+      <div class="why-card" data-animate="fade-up" data-delay="500">
+        <div class="why-icon">
+          <i class="fas fa-tags"></i>
+        </div>
+        <h3>أسعار مناسبة</h3>
+        <p>أفضل الأسعار مع عروض وخصومات للعملاء الجدد</p>
+      </div>
+      <div class="why-card" data-animate="fade-up" data-delay="600">
+        <div class="why-icon">
+          <i class="fas fa-headset"></i>
+        </div>
+        <h3>دعم فني 24/7</h3>
+        <p>فريق الدعم متاح على مدار الساعة للاستشارات والمتابعة بعد البيع</p>
+      </div>
+    </div>
+<div class="section-cta">
+       <a href="https://wa.me/966583772790" class="btn-whatsapp-inline" target="_blank" rel="noopener">
+         <i class="fab fa-whatsapp"></i> تحدث مع مهندس
+       </a>
+     </div>
+   </div>
+  </section>
+
   <!-- Hero Trust Section -->
-  <section class="hero-trust">
+  <!-- <section class="hero-trust">
     <div class="container">
       <div class="hero-trust-grid">
         <div class="hero-trust-card" data-animate="fade-up">
@@ -105,10 +193,10 @@
         </div>
       </div>
     </div>
-  </section>
+  </section> -->
 
   <!-- About Section -->
-<section id="about" class="about section">
+<!-- <section id="about" class="about section">
   <div class="container">
     <div class="section-header" data-animate="fade-up">
       <span class="section-tag">من نحن</span>
@@ -150,7 +238,7 @@
       </div>
     </div>
   </div>
-</section>
+</section> -->
 
 <!-- Services Section -->
 <section id="services" class="services section">
@@ -228,7 +316,7 @@
     </div>
     <div class="gallery-grid">
       <div class="gallery-item" data-animate="fade-up" data-delay="100">
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/images/brand_04.jpg" alt="مشروع مظلات" loading="lazy">
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/images/brand_02.jpg" alt="مشروع مظلات" loading="lazy">
         <div class="gallery-overlay">
           <i class="fas fa-expand"></i>
         </div>
@@ -240,7 +328,7 @@
         </div>
       </div>
       <div class="gallery-item" data-animate="fade-up" data-delay="300">
-        <img src="<?php echo get_template_directory_uri(); ?>/assets/images/brand_06.jpg" alt="مشروع مظلات سيارات" loading="lazy">
+        <img src="<?php echo get_template_directory_uri(); ?>/assets/images/brand_03.jpg" alt="مشروع مظلات سيارات" loading="lazy">
         <div class="gallery-overlay">
           <i class="fas fa-expand"></i>
         </div>
@@ -263,7 +351,7 @@
           <i class="fas fa-expand"></i>
         </div>
       </div>
-      <div class="gallery-item" data-animate="fade-up" data-delay="700">
+      <!-- <div class="gallery-item" data-animate="fade-up" data-delay="700">
         <img src="<?php echo get_template_directory_uri(); ?>/assets/images/brand_10.jpg" alt="مشروع برجولات" loading="lazy">
         <div class="gallery-overlay">
           <i class="fas fa-expand"></i>
@@ -280,7 +368,7 @@
         <div class="gallery-overlay">
           <i class="fas fa-expand"></i>
         </div>
-      </div>
+      </div> -->
     </div>
     <div class="section-cta">
       <a href="https://wa.me/966583772790" class="btn-whatsapp-inline" target="_blank" rel="noopener">
@@ -295,66 +383,6 @@
   <span class="lightbox-close">&times;</span>
   <img class="lightbox-img" src="" alt="">
 </div>
-
-<!-- Why Choose Us Section -->
-<section id="why" class="why section">
-  <div class="container">
-    <div class="section-header" data-animate="fade-up">
-      <span class="section-tag">لماذا نحن</span>
-      <h2 class="section-title">ليش تختارنا؟</h2>
-      <p class="section-desc">نقدم جودة عالية واحترافية في كل مشروع</p>
-    </div>
-    <div class="why-grid">
-      <div class="why-card" data-animate="fade-up" data-delay="100">
-        <div class="why-icon">
-          <i class="fas fa-gem"></i>
-        </div>
-        <h3>خامات قوية</h3>
-        <p>نستخدم أجود الخامات تتحمل الحرارة والشمس</p>
-      </div>
-      <div class="why-card" data-animate="fade-up" data-delay="200">
-        <div class="why-icon">
-          <i class="fas fa-tools"></i>
-        </div>
-        <h3>فريق محترف</h3>
-        <p>فريق مهندسين وفنيين خبرة في المضلات والسواتر</p>
-      </div>
-      <div class="why-card" data-animate="fade-up" data-delay="300">
-        <div class="why-icon">
-          <i class="fas fa-shield-alt"></i>
-        </div>
-        <h3>ضمان</h3>
-        <p>ضمان يصل لـ 10 سنوات على كل العمل مع صيانة مجانية</p>
-      </div>
-      <div class="why-card" data-animate="fade-up" data-delay="400">
-        <div class="why-icon">
-          <i class="fas fa-clock"></i>
-        </div>
-        <h3>نلتزم بالمواعيد</h3>
-        <p>نلتزم بمواعيد التسليم مع الحفاظ على الجودة</p>
-      </div>
-      <div class="why-card" data-animate="fade-up" data-delay="500">
-        <div class="why-icon">
-          <i class="fas fa-tags"></i>
-        </div>
-        <h3>أسعار مناسبة</h3>
-        <p>أفضل الأسعار مع عروض وخصومات للعملاء الجدد</p>
-      </div>
-      <div class="why-card" data-animate="fade-up" data-delay="600">
-        <div class="why-icon">
-          <i class="fas fa-headset"></i>
-        </div>
-        <h3>دعم فني 24/7</h3>
-        <p>فريق الدعم متاح على مدار الساعة للاستشارات والمتابعة بعد البيع</p>
-      </div>
-    </div>
-<div class="section-cta">
-       <a href="https://wa.me/966583772790" class="btn-whatsapp-inline" target="_blank" rel="noopener">
-         <i class="fab fa-whatsapp"></i> تحدث مع مهندس
-       </a>
-     </div>
-   </div>
- </section>
 
 <!-- Hanagar Section -->
 <section id="hangar" class="hangar section">
@@ -483,6 +511,83 @@
     </div>
   </section>
 
+  <!-- Why Choose Naif Comparison Section -->
+  <section id="why-naif" class="why-naif section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">لماذا نايف</span>
+        <h2 class="section-title">لماذا يختار العملاء نايف؟</h2>
+        <p class="section-desc">مقارنة صادقة توفر النور والأمان فقط</p>
+      </div>
+      <div class="comparison-table-wrapper" data-animate="fade-up">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th class="criteria-col">المعيار</th>
+              <th class="naif-col">نايف</th>
+              <th class="competitors-col">المنافسين</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>خامات عالية الجودة</td>
+              <td class="naif-value"><span class="badge badge-yes">✅</span></td>
+              <td class="competitors-value"><span class="badge badge-no">❓</span></td>
+            </tr>
+            <tr>
+              <td>ضمان يصل إلى 10 سنوات</td>
+              <td class="naif-value"><span class="badge badge-yes">✅</span></td>
+              <td class="competitors-value"><span class="badge badge-no">❓</span></td>
+            </tr>
+            <tr>
+              <td>فريق فني متخصص</td>
+              <td class="naif-value"><span class="badge badge-yes">✅</span></td>
+              <td class="competitors-value"><span class="badge badge-no">❓</span></td>
+            </tr>
+            <tr>
+              <td>تنفيذ سريع والتزام بالمواعيد</td>
+              <td class="naif-value"><span class="badge badge-yes">✅</span></td>
+              <td class="competitors-value"><span class="badge badge-no">❓</span></td>
+            </tr>
+            <tr>
+              <td>معاينة واستشارة مجانية</td>
+              <td class="naif-value"><span class="badge badge-yes">✅</span></td>
+              <td class="competitors-value"><span class="badge badge-no">❓</span></td>
+            </tr>
+            <tr>
+              <td>أسعار تنافسية مباشرة</td>
+              <td class="naif-value"><span class="badge badge-yes">✅</span></td>
+              <td class="competitors-value"><span class="badge badge-no">❓</span></td>
+            </tr>
+            <tr>
+              <td>تصاميم متعددة حسب الطلب</td>
+              <td class="naif-value"><span class="badge badge-yes">✅</span></td>
+              <td class="competitors-value"><span class="badge badge-no">❓</span></td>
+            </tr>
+            <tr>
+              <td>خدمة جميع مناطق المملكة</td>
+              <td class="naif-value"><span class="badge badge-yes">✅</span></td>
+              <td class="competitors-value"><span class="badge badge-no">❓</span></td>
+            </tr>
+            <tr>
+              <td>متابعة وخدمة ما بعد التنفيذ</td>
+              <td class="naif-value"><span class="badge badge-yes">✅</span></td>
+              <td class="competitors-value"><span class="badge badge-no">❓</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="comparison-footer" data-animate="fade-up">
+        <p>نعمل بأعلى معايير الجودة لنقدم حلول تظليل تجمع بين المتانة، والجمال، والسعر المناسب، مع الالتزام الكامل بالمواعيد ورضا العميل.</p>
+      </div>
+      <div class="section-cta">
+        <a href="https://wa.me/966583772790" class="btn-whatsapp-inline" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> احصل على عرض سعر
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- Works Steps Section -->
   <section id="steps" class="steps section">
     <div class="container">
@@ -499,7 +604,7 @@
             <p>واتساب أو اتصل بنا ونتواصلك بأسرع وقت</p>
           </div>
         </div>
-        <div class="step-arrow" aria-hidden="true">↓</div>
+        <div class="step-arrow" aria-hidden="true">←</div>
         <div class="step-item" data-animate="fade-up" data-delay="180">
           <div class="step-number">2</div>
           <div class="step-content">
@@ -507,7 +612,7 @@
             <p>نرسل لك فريق للمعاينة والقياسات مجاناً</p>
           </div>
         </div>
-        <div class="step-arrow" aria-hidden="true">↓</div>
+        <div class="step-arrow" aria-hidden="true">←</div>
         <div class="step-item" data-animate="fade-up" data-delay="260">
           <div class="step-number">3</div>
           <div class="step-content">
@@ -515,7 +620,7 @@
             <p>نرسل لك عرض سعر واضح ومفصل خلال وقت قياسي</p>
           </div>
         </div>
-        <div class="step-arrow" aria-hidden="true">↓</div>
+        <div class="step-arrow" aria-hidden="true">←</div>
         <div class="step-item" data-animate="fade-up" data-delay="340">
           <div class="step-number">4</div>
           <div class="step-content">
@@ -523,7 +628,7 @@
             <p>فريق محترف ينفذ العمل بدقة وفي الموعد المحدد</p>
           </div>
         </div>
-        <div class="step-arrow" aria-hidden="true">↓</div>
+        <div class="step-arrow" aria-hidden="true">←</div>
         <div class="step-item" data-animate="fade-up" data-delay="420">
           <div class="step-number">5</div>
           <div class="step-content">
@@ -551,70 +656,113 @@
       <div class="materials-grid">
         <div class="material-card" data-animate="fade-up" data-delay="100">
           <div class="material-image">
-            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="10" y="20" width="60" height="45" rx="4" fill="#1a1a2e"/>
-              <rect x="15" y="25" width="50" height="35" rx="2" fill="#3a3a5e"/>
-              <path d="M25 30H55" stroke="#b39468" stroke-width="2" stroke-linecap="round"/>
-              <path d="M25 38H55" stroke="#b39468" stroke-width="2" stroke-linecap="round"/>
-              <path d="M25 46H45" stroke="#b39468" stroke-width="2" stroke-linecap="round"/>
-            </svg>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/خامات/800x800-1_-GO__MTY3MDc3NzM2OTgzNjY1OTc5MTcyNg.jpg" alt="قماش رواق" loading="lazy" decoding="async" width="800" height="800">
           </div>
-          <h3>PVC</h3>
+          <div class="material-overlay">
+            <i class="fas fa-expand"></i>
+          </div>
+          <div class="material-info">
+            <h3>قماش رواق</h3>
+          </div>
         </div>
         <div class="material-card" data-animate="fade-up" data-delay="180">
           <div class="material-image">
-            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="40" cy="35" r="18" fill="#555555"/>
-              <circle cx="40" cy="35" r="10" fill="#888888"/>
-              <path d="M30 53H50L48 65H32L30 53Z" fill="#555555"/>
-            </svg>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/خامات/ألواح-حائط-ساندوتش-بانل-متنوعة.jpg" alt="ساندوتش بانل" loading="lazy" decoding="async" width="800" height="800">
           </div>
-          <h3>حديد</h3>
+          <div class="material-overlay">
+            <i class="fas fa-expand"></i>
+          </div>
+          <div class="material-info">
+            <h3>ساندوتش بانل</h3>
+          </div>
         </div>
         <div class="material-card" data-animate="fade-up" data-delay="260">
           <div class="material-image">
-            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="10" y="10" width="60" height="60" rx="4" fill="#a8d8ea" stroke="#6bb6d6" stroke-width="2"/>
-              <path d="M10 30H70" stroke="#ffffff" stroke-width="2" stroke-dasharray="4 4"/>
-              <path d="M10 50H70" stroke="#ffffff" stroke-width="2" stroke-dasharray="4 4"/>
-            </svg>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/خامات/wpc-indoor-wood-plastic-grille-wpc-wall-panel2fab9d4d-58ff-42ff-8135-256b5c7d45af.jpg" alt="خشب بلاستيكي مدمج WPC" loading="lazy" decoding="async" width="800" height="800">
           </div>
-          <h3>لكسان</h3>
+          <div class="material-overlay">
+            <i class="fas fa-expand"></i>
+          </div>
+          <div class="material-info">
+            <h3>خشب بلاستيكي مدمج (WPC)</h3>
+          </div>
         </div>
         <div class="material-card" data-animate="fade-up" data-delay="340">
           <div class="material-image">
-            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M40 15L65 25V55L40 65L15 55V25L40 15Z" fill="#c19a6b"/>
-              <path d="M40 15L40 65" stroke="#8a6d3b" stroke-width="1.5"/>
-              <path d="M15 25L40 35L65 25" stroke="#8a6d3b" stroke-width="1.5"/>
-              <path d="M15 55L40 65" stroke="#8a6d3b" stroke-width="1.5"/>
-            </svg>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/خامات/Germany-Standard-Waterproof-650gsm-Canvas-PVC-Coated-Tarpaulin-Fabric-Roll-for-Truck-Cover-Side-Curtain.avif" alt="قماش ألماني PVC" loading="lazy" decoding="async" width="800" height="800">
           </div>
-          <h3>خشب</h3>
+          <div class="material-overlay">
+            <i class="fas fa-expand"></i>
+          </div>
+          <div class="material-info">
+            <h3>قماش ألماني PVC</h3>
+          </div>
         </div>
         <div class="material-card" data-animate="fade-up" data-delay="420">
           <div class="material-image">
-            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="15" y="10" width="50" height="60" rx="2" fill="#2a2a5e"/>
-              <path d="M10 20H70" stroke="#b39468" stroke-width="3" stroke-linecap="round"/>
-              <path d="M12 30H68" stroke="#d4b88a" stroke-width="2" stroke-linecap="round"/>
-              <path d="M12 40H68" stroke="#d4b88a" stroke-width="2" stroke-linecap="round"/>
-              <path d="M12 50H68" stroke="#d4b88a" stroke-width="2" stroke-linecap="round"/>
-            </svg>
+            <img src="<?php echo get_template_directory_uri(); ?>/assets/خامات/tlHO27XozhbgE6MWWigZ4XKHQWoBdZ5eYRsn81jq.jpg" alt="قرميد معدني" loading="lazy" decoding="async" width="800" height="800">
           </div>
-          <h3>قماش ألماني</h3>
+          <div class="material-overlay">
+            <i class="fas fa-expand"></i>
+          </div>
+          <div class="material-info">
+            <h3>قرميد معدني</h3>
+          </div>
         </div>
-        <div class="material-card" data-animate="fade-up" data-delay="500">
-          <div class="material-image">
-            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="15" y="20" width="20" height="40" rx="2" fill="#d4d4d4"/>
-              <rect x="35" y="20" width="30" height="8" rx="2" fill="#e8e8e8"/>
-              <rect x="35" y="32" width="30" height="8" rx="2" fill="#e8e8e8"/>
-              <rect x="15" y="30" width="20" height="8" rx="2" fill="#c4c4c4"/>
-              <path d="M15 28H35" stroke="#ffffff" stroke-width="1"/>
-            </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients Section -->
+  <section id="clients" class="clients section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">عملاؤنا</span>
+        <h2 class="section-title">من هم عملاؤنا؟</h2>
+        <p class="section-desc">نفخر بتنفيذ مشاريع متنوعة تخدم مختلف القطاعات السكنية والتجارية والحكومية في جميع أنحاء المملكة</p>
+      </div>
+      <div class="clients-grid">
+        <div class="client-card" data-animate="fade-up" data-delay="100">
+          <div class="client-icon"><i class="fas fa-home"></i></div>
+          <div class="client-card-content">
+            <h3>المنازل</h3>
+            <p>حلول تظليل وسواتر تناسب المنازل بمختلف المساحات والتصاميم.</p>
           </div>
-          <h3>ساندوتش بانل</h3>
+        </div>
+        <div class="client-card" data-animate="fade-up" data-delay="180">
+          <div class="client-icon"><i class="fas fa-building"></i></div>
+          <div class="client-card-content">
+            <h3>الفلل</h3>
+            <p>تصاميم عصرية تضيف الخصوصية والجمال للفلل والقصور.</p>
+          </div>
+        </div>
+        <div class="client-card" data-animate="fade-up" data-delay="260">
+          <div class="client-icon"><i class="fas fa-umbrella-beach"></i></div>
+          <div class="client-card-content">
+            <h3>الاستراحات</h3>
+            <p>مظلات وبرجولات وبيوت شعر تناسب الاستراحات والجلسات الخارجية.</p>
+          </div>
+        </div>
+        <div class="client-card" data-animate="fade-up" data-delay="340">
+          <div class="client-icon"><i class="fas fa-school"></i></div>
+          <div class="client-card-content">
+            <h3>المدارس</h3>
+            <p>مظلات ساحات ومواقف وحلول تظليل آمنة وعملية.</p>
+          </div>
+        </div>
+        <div class="client-card" data-animate="fade-up" data-delay="420">
+          <div class="client-icon"><i class="fas fa-mosque"></i></div>
+          <div class="client-card-content">
+            <h3>المساجد</h3>
+            <p>تنفيذ مظلات وسواتر للمساجد والساحات الخارجية بخامات عالية الجودة.</p>
+          </div>
+        </div>
+        <div class="client-card" data-animate="fade-up" data-delay="500">
+          <div class="client-icon"><i class="fas fa-warehouse"></i></div>
+          <div class="client-card-content">
+            <h3>المستودعات</h3>
+            <p>هناجر ومستودعات وسواتر صناعية تتحمل الظروف المناخية المختلفة.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -696,41 +844,92 @@
         </a>
       </div>
     </div>
-  </section>
-
-  <!-- Testimonials Section -->
-  <section id="testimonials" class="testimonials section">
-  <div class="container">
-    <div class="section-header" data-animate="fade-up">
-      <span class="section-tag">آراء العملاء</span>
-      <h2 class="section-title">ماذا يقول عملاؤنا</h2>
-      <p class="section-desc">آراء حقيقية من عملاء راضين عن خدماتنا</p>
-    </div>
-    <div class="testimonials-grid">
-      <div class="testimonial-card" data-animate="fade-up" data-delay="100">
-        <div class="testimonial-stars">⭐️⭐️⭐️⭐️⭐️</div>
-        <div class="testimonial-content">
-          <p>ركبوا سواتر خلال يومين وجودتهم ممتازة.</p>
-        </div>
-        <div class="testimonial-author">
-          <div class="author-name">محمد</div>
-        </div>
-      </div>
-      <div class="testimonial-card" data-animate="fade-up" data-delay="200">
-        <div class="testimonial-stars">⭐️⭐️⭐️⭐️⭐️</div>
-        <div class="testimonial-content">
-          <p>أفضل سعر بالرياض.</p>
-        </div>
-        <div class="testimonial-author">
-          <div class="author-name">عبدالله</div>
-        </div>
-      </div>
-    </div>
-  </div>
 </section>
 
-<!-- Contact Section -->
-<section id="contact" class="contact section">
+   <!-- FAQ Section -->
+  <section id="faq" class="faq section">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">الأسئلة الشائعة</span>
+        <h2 class="section-title">الأسئلة الشائعة</h2>
+        <p class="section-desc">إجابات على الاستفسارات الأكثر شيوعاً</p>
+      </div>
+      <div class="faq-list" data-animate="fade-up">
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span class="faq-number">1</span>
+            <span>كم مدة تنفيذ المشروع؟</span>
+            <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+          </summary>
+          <div class="faq-answer">
+            <p>تختلف مدة التنفيذ حسب نوع المشروع وحجمه، ولكن يتم تنفيذ معظم المشاريع خلال 48 ساعة إلى عدة أيام بعد المعاينة واعتماد الطلب.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span class="faq-number">2</span>
+            <span>هل يوجد ضمان على الأعمال؟</span>
+            <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+          </summary>
+          <div class="faq-answer">
+            <p>نعم، نقدم ضمانًا يصل إلى 10 سنوات على العديد من منتجاتنا وخاماتنا، مع الحرص على استخدام مواد عالية الجودة تتحمل الظروف المناخية في المملكة.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span class="faq-number">3</span>
+            <span>هل المعاينة مجانية؟</span>
+            <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+          </summary>
+          <div class="faq-answer">
+            <p>نعم، نوفر زيارة ومعاينة مجانية لموقع المشروع لتحديد المقاسات، وتقديم الاستشارة المناسبة، وإعداد عرض السعر بدون أي التزام.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span class="faq-number">4</span>
+            <span>ما أنواع السواتر التي توفرونها؟</span>
+            <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+          </summary>
+          <div class="faq-answer">
+            <p>نوفر العديد من الأنواع لتناسب مختلف الاحتياجات، ومنها:</p>
+            <ul>
+              <li>سواتر حديد</li>
+              <li>سواتر خشب</li>
+              <li>سواتر PVC</li>
+              <li>سواتر مجدول</li>
+              <li>سواتر شرائح</li>
+              <li>سواتر لكسان</li>
+            </ul>
+            <p>مع خيارات متعددة من الألوان والتصاميم.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span class="faq-number">5</span>
+            <span>هل تقدمون خدماتكم خارج الرياض؟</span>
+            <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+          </summary>
+          <div class="faq-answer">
+            <p>نعم، نقدم خدماتنا في مختلف مناطق المملكة العربية السعودية، ويتم تحديد موعد التنفيذ وفق موقع المشروع.</p>
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-question">
+            <span class="faq-number">6</span>
+            <span>هل يوجد تقسيط؟</span>
+            <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+          </summary>
+          <div class="faq-answer">
+            <p>يعتمد ذلك على نوع المشروع وقيمته. تواصل معنا لمعرفة خيارات الدفع المتاحة، وسيقوم فريقنا بمساعدتك واختيار الأنسب لك.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact section">
   <div class="container">
     <div class="section-header" data-animate="fade-up">
       <span class="section-tag">تواصل معنا</span>
