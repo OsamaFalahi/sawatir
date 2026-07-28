@@ -11,6 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="<?php echo home_url('/'); ?>">
 <title><?php wp_title('|', true, 'right'); ?></title>
+<link rel="icon" type="image/png" href="<?php echo get_template_directory_uri(); ?>/assets/sawater logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <?php wp_head(); ?>
@@ -34,6 +35,8 @@
             <li><a href="#why" class="nav-link">لماذا نحن</a></li>
             <li><a href="#hangar" class="nav-link">هناجر</a></li>
             <li><a href="#brgolat" class="nav-link">برجولات</a></li>
+            <li><a href="#baytshar" class="nav-link">بيوت شعر</a></li>
+            <li><a href="#testimonials" class="nav-link">آراء العملاء</a></li>
             <li><a href="#contact" class="nav-link">تواصل معنا</a></li>
          </ul>
        </nav>

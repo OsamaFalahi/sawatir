@@ -22,19 +22,23 @@
            <li><a href="#gallery">أعمالنا</a></li>
            <li><a href="#hangar">هناجر ومستودعات</a></li>
            <li><a href="#brgolat">برجولات</a></li>
+           <li><a href="#baytshar">بيوت شعر</a></li>
+           <li><a href="#testimonials">آراء العملاء</a></li>
            <li><a href="#why">لماذا نحن</a></li>
          </ul>
       </div>
       <div class="footer-col">
         <h4>خدماتنا</h4>
         <ul>
-          <li><a href="#services">مظلات السيارات</a></li>
-          <li><a href="#services">سواتر المنازل</a></li>
-          <li><a href="#services">مظلات الحدائق</a></li>
-<li><a href="#hangar">هناجر ومستودعات</a></li>
-           <li><a href="#services">مظلات الشد الإنشائي</a></li>
-           <li><a href="#brgolat">برجولات</a></li>
-           <li><a href="#services">مظلات المسابح</a></li>
+          <li><a href="#services">سواتر</a></li>
+          <li><a href="#services">هناجر ومستودعات</a></li>
+          <li><a href="#services">مظلات</a></li>
+          <li><a href="#services">بيوت شعر</a></li>
+          <li><a href="#services">قرميد</a></li>
+          <li><a href="#services">برجولات</a></li>
+          <li><a href="#hangar">هناجر ومستودعات</a></li>
+          <li><a href="#brgolat">برجولات</a></li>
+          <li><a href="#baytshar">بيوت شعر</a></li>
         </ul>
       </div>
       <div class="footer-col">

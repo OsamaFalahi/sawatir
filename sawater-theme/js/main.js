@@ -114,7 +114,7 @@ document.addEventListener('DOMContentLoaded', function() {
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.querySelector('.lightbox-img');
   const lightboxClose = document.querySelector('.lightbox-close');
-  const galleryItems = document.querySelectorAll('.gallery-item');
+  const galleryItems = document.querySelectorAll('.gallery-item, .hangar-item, .brgolat-item');
 
   galleryItems.forEach(function(item) {
     item.addEventListener('click', function() {
